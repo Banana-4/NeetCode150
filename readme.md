@@ -90,7 +90,7 @@ Do not look inside yourself for solutions. Do not be proud or think that the sol
 
 ### 8. Trie
 
-* Implement Trie (Prefix Tree)
+* Implement Trie (Prefix Tree) ✅
 * Design Add and Search Words Data Structure
 * Word Search II
 
